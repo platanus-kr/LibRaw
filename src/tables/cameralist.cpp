@@ -879,6 +879,7 @@ static const char *static_camera_list[] = {
 	"Olympus XZ-10",
 	"OM Digital Solutions OM-1",
 	"OM Digital Solutions OM-1 Mark II",
+	"OM Digital Solutions OM-3",
 	"OM Digital Solutions OM-5",
 	"OmniVision 4688",
 	"OmniVision OV5647",
